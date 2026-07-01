@@ -1,6 +1,12 @@
 {
   "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
     "lib": ["ES2022"],
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
     "noEmit": true,
     "skipLibCheck": true,
     "isolatedModules": true,
@@ -8,7 +14,7 @@
     "moduleResolution": "bundler",
     "useDefineForClassFields": true,
     "allowImportingTsExtensions": true,
-    "rootDir": "src"
+    "rootDir": "."
   },
-  "include": ["src"]
+  "include": ["src", "tests", "rslib.config.ts", "rstest.config.ts"]
 }
